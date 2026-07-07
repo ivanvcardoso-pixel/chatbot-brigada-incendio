@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot Brigada de Incêndio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Container do Chatbot Flutuante -->
+  <div class="chatbot-container">
+    
+    <!-- Card do Chat (Inicia oculto) -->
+    <section id="chatCard" class="chat-card" style="display: none;">
+      <header class="chat-header">
+        <h1>Brigada de Emergência</h1>
+        <p>Prevenção e Segurança Industrial</p>
+      </header>
+
+      <section id="chat" class="chat-box">
+        <div class="message bot">
+          Olá! Sou o assistente da Brigada. Como posso ajudar na segurança da sua empresa hoje?
+        </div>
+      </section>
+
+      <section class="input-area">
+        <textarea
+          id="mensagem"
+          placeholder="Digite sua dúvida sobre segurança..."
+          rows="2"
+        ></textarea>
+        <div class="buttons">
+          <button id="btnEnviar">Enviar</button>
+          <button id="btnLimpar" class="secondary">Limpar</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- Botão Flutuante (Bolha) -->
+    <button class="chat-toggle" id="btnToggleChat">
+      <span class="icon">🔥</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
